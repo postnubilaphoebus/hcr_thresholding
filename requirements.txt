@@ -4,3 +4,4 @@ tifffile>=2023.7
 scikit-image>=0.21
 scikit-dimension>=0.3.4
 crackle-codec>=0.42
+matplotlib>=3.7
