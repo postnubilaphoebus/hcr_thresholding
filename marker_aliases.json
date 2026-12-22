@@ -1,0 +1,1512 @@
+{
+  "adcyap1a-hcr": [
+    "adcyap1",
+    "adcyap1a",
+    "adenylate cyclase activating polypeptide 1a",
+    "af217251",
+    "GHRH-LP1",
+    "ghrh-pacap1",
+    "GRF-PACAP",
+    "PACAP",
+    "PACAP1",
+    "xx:af217251",
+    "zgc:103760"
+  ],
+  "agrn": [
+    "agrin",
+    "hm:gc12",
+    "sb:eu553",
+    "wu:fb57e07"
+  ],
+  "agrp": [
+    "agouti related neuropeptide",
+    "agrp1",
+    "si:dkey-193l8.2"
+  ],
+  "alcamb": [
+    "activated leukocyte cell adhesion molecule b",
+    "fb53h09",
+    "fb80a10",
+    "neurolin-b",
+    "nlcam",
+    "si:ch211-190h2.4",
+    "wu:fb53h09",
+    "wu:fb80a10",
+    "wu:fc14b01"
+  ],
+  "aldh1a2": [
+    "aldehyde dehydrogenase 1 family, member A2",
+    "neckless",
+    "nls",
+    "no-fin",
+    "nof",
+    "raldh2"
+  ],
+  "aldoab": [
+    "aldolase, fructose-bisphosphate A b",
+    "hm:zeh0036",
+    "zgc:77696"
+  ],
+  "aldocb": [
+    "aldoc",
+    "aldolase, fructose-bisphosphate C, b"
+  ],
+  "ascl1a": [
+    "achaete-scute family bHLH transcription factor 1a",
+    "asha",
+    "id:ibd5085",
+    "pia",
+    "pituitary absent",
+    "Zash-1a",
+    "zash1a",
+    "zasha"
+  ],
+  "ascl1b": [
+    "achaete-scute family bHLH transcription factor 1b",
+    "ashb",
+    "Zash-1b",
+    "zashb"
+  ],
+  "asip2b": [
+    "A2",
+    "agouti signaling protein, nonagouti homolog (mouse) 2b",
+    "agrp2",
+    "asip",
+    "asip2"
+  ],
+  "atf5a": [
+    "activating transcription factor 5a",
+    "si:dkey-127j5.5"
+  ],
+  "atf5b": [
+    "activating transcription factor 5b",
+    "fc14a10",
+    "wu:fc14a10"
+  ],
+  "atoh7": [
+    "ath5",
+    "atonal bHLH transcription factor 7",
+    "lak",
+    "lakritz",
+    "Zath5"
+  ],
+  "avp": [
+    "arginine vasopressin",
+    "arginine vasotocin",
+    "avpl",
+    "AVT",
+    "vasotocin neurophysin",
+    "vsnp",
+    "VT-NP"
+  ],
+  "barhl1b": [
+    "BarH like homeobox 1b",
+    "barhl1",
+    "barhl1.1"
+  ],
+  "bhlhe23": [
+    "basic helix-loop-helix family, member e23",
+    "Beta3b",
+    "bhlhb4",
+    "zgc:111964"
+  ],
+  "bmp16": [
+    "bone morphogenetic protein 16"
+  ],
+  "btbd3b": [
+    "BTB domain containing 3b",
+    "si:dkey-246k9.2"
+  ],
+  "c1ql3b": [
+    "c1ql1",
+    "c1ql1a",
+    "complement C1q like 3b",
+    "Crf1",
+    "zgc:77412"
+  ],
+  "ca8-hcr": [
+    "ca8",
+    "carbonic anhydrase 8 (inactive)",
+    "CARP VIII",
+    "zgc:110118"
+  ],
+  "cabp5b": [
+    "calcium binding protein 5b",
+    "zgc:109977"
+  ],
+  "calb1": [
+    "calbindin 1",
+    "fj53a05",
+    "wu:fj53a05"
+  ],
+  "calb2a": [
+    "calb2l",
+    "calbindin 2a",
+    "calretinin",
+    "wu:fq18e08",
+    "zgc:73115"
+  ],
+  "calb2b": [
+    "calb2",
+    "calbindin 2b",
+    "calretinin",
+    "wu:fq17g09",
+    "zgc:73099"
+  ],
+  "calca": [
+    "calc",
+    "calcitonin",
+    "calcitonin related polypeptide alpha",
+    "cgrp",
+    "zgc:92886"
+  ],
+  "cart2": [
+    "cart2a",
+    "cocaine- and amphetamine-regulated transcript 2",
+    "zgc:110124"
+  ],
+  "ccka": [
+    "cck",
+    "CCK8",
+    "cholecystokinin a",
+    "si:ch73-138e9.1"
+  ],
+  "ccka-hcr": [
+    "cck",
+    "CCK8",
+    "ccka",
+    "cholecystokinin a",
+    "si:ch73-138e9.1"
+  ],
+  "cckar-hcr": [
+    "cckar",
+    "cholecystokinin A receptor",
+    "unm_sa41061"
+  ],
+  "cckb": [
+    "cholecystokinin b",
+    "wu:fq26c12"
+  ],
+  "cdc45-hcr": [
+    "cdc45",
+    "CDC45 cell division cycle 45 homolog (S. cerevisiae)",
+    "cdc45l",
+    "wu:fi05h01",
+    "zgc:56264"
+  ],
+  "cdca7a": [
+    "cdca7",
+    "cell division cycle associated 7a",
+    "sb:cb590",
+    "sr:nyz142",
+    "zgc:110113"
+  ],
+  "cdca8-hcr": [
+    "cb373",
+    "cdca8",
+    "cdca8l",
+    "cell division cycle associated 8",
+    "Dasra B",
+    "DrDasraB",
+    "sb:cb373",
+    "zgc:101607"
+  ],
+  "cdk1-hcr": [
+    "cdc2",
+    "cdk1",
+    "cyclin dependent kinase 1",
+    "wu:fc30e01",
+    "zgc:92032"
+  ],
+  "cebpa": [
+    "c/ebpa",
+    "cb1062",
+    "CCAAT enhancer binding protein alpha",
+    "chunp6777",
+    "fj20f03",
+    "unm_sm1120",
+    "wu:fj20f03"
+  ],
+  "chata": [
+    "baj",
+    "chat",
+    "choline O-acetyltransferase a",
+    "unm tk64",
+    "unm_tk64"
+  ],
+  "chatb": [
+    "choline O-acetyltransferase b"
+  ],
+  "chd4a": [
+    "chromodomain helicase DNA binding protein 4a",
+    "im:7143343",
+    "si:ch211-51m24.3"
+  ],
+  "chodl": [
+    "chondrolectin",
+    "zgc:110088"
+  ],
+  "chrm2a-hcr": [
+    "cholinergic receptor, muscarinic 2a",
+    "chrm2",
+    "chrm2a"
+  ],
+  "chrm3a": [
+    "cholinergic receptor, muscarinic 3a",
+    "DrM3A"
+  ],
+  "chrm4a": [
+    "cholinergic receptor, muscarinic 4a",
+    "DrM4A",
+    "wu:fk59h03"
+  ],
+  "chrm4b": [
+    "cholinergic receptor, muscarinic 4b",
+    "DrM4B",
+    "si:ch73-151m17.5"
+  ],
+  "chrna2b": [
+    "cholinergic receptor nicotinic alpha 2b subunit",
+    "si:ch211-142k18.2"
+  ],
+  "cort": [
+    "PPSS3",
+    "somatostatin family member 6.1",
+    "SS2",
+    "sst3",
+    "sst6.1",
+    "sst7",
+    "zgc:153708"
+  ],
+  "crabp1a": [
+    "cellular retinoic acid binding protein 1a",
+    "crabp1",
+    "zgc:110497"
+  ],
+  "crema": [
+    "cAMP responsive element modulator a",
+    "fk66d05",
+    "si:dkey-177e13.4",
+    "wu:fk66d05",
+    "Zfcrem"
+  ],
+  "crha": [
+    "corticotropin releasing hormone a",
+    "crfa",
+    "crh1a",
+    "si:dkey-146p10.1"
+  ],
+  "crhb": [
+    "corticotropin releasing hormone b",
+    "CRF",
+    "crfb",
+    "crh",
+    "crh1b",
+    "zgc:101864"
+  ],
+  "crhbp": [
+    "corticotropin releasing hormone binding protein",
+    "CRF-BP",
+    "crfbp",
+    "zgc:91905"
+  ],
+  "crx": [
+    "cone-rod homeobox"
+  ],
+  "cyp19a1b-hcr": [
+    "AroB",
+    "aromatase B",
+    "brain aromatase",
+    "cyp19a1b",
+    "CYP19a2",
+    "cyp19b",
+    "cytochrome P450 family 19 subfamily A member 1b",
+    "P450aromB",
+    "zgc:92614"
+  ],
+  "dacha": [
+    "dachshund a"
+  ],
+  "dazap1": [
+    "DAZ associated protein 1"
+  ],
+  "dbh": [
+    "dopamine beta-hydroxylase (dopamine beta-monooxygenase)"
+  ],
+  "dbx1a": [
+    "developing brain homeobox 1a",
+    "fc15c04",
+    "H2.0-like homeobox 1",
+    "hlx-1",
+    "hlx1",
+    "wu:fc15c04",
+    "zgc:109861"
+  ],
+  "dla": [
+    "cb335",
+    "delta A",
+    "deltaA",
+    "fa04c10",
+    "wu:fa04c10"
+  ],
+  "dlx2a": [
+    "distal-less homeobox 2a",
+    "dlx-2",
+    "dlx2",
+    "zgc:110518"
+  ],
+  "dlx5a": [
+    "distal-less homeobox 5a",
+    "dlx4",
+    "zgc:101787"
+  ],
+  "dmbx1a": [
+    "diencephalon/mesencephalon homeobox 1a",
+    "dmbx1",
+    "etID309750.1",
+    "mbx",
+    "otx3",
+    "zMbx1"
+  ],
+  "drd4a": [
+    "dopamine receptor D4a",
+    "zgc:158147"
+  ],
+  "drgx": [
+    "dorsal root ganglia homeobox",
+    "drg11",
+    "prrxl1"
+  ],
+  "emx2": [
+    "empty spiracles homeobox 2",
+    "fk69b03",
+    "wu:fk69b03",
+    "zgc:109855"
+  ],
+  "en1b": [
+    "eng1b",
+    "eng4",
+    "engrailed 4",
+    "engrailed homeobox 1b",
+    "wu:fc84e11",
+    "zgc:113499"
+  ],
+  "enc3": [
+    "ectodermal-neural cortex 3",
+    "enc1",
+    "enc1l",
+    "id:ibd3303",
+    "wu:fi15g12"
+  ],
+  "eomesa": [
+    "eom",
+    "eom-a",
+    "eomes",
+    "eomes1",
+    "eomesodermin homolog a",
+    "tbr2",
+    "tbr2a"
+  ],
+  "esrrb": [
+    "errb",
+    "ERRbeta",
+    "estrogen related receptor beta",
+    "NR3B2"
+  ],
+  "esrrga": [
+    "errg",
+    "ERRgamma",
+    "esrrg",
+    "estrogen related receptor gamma a",
+    "NR3B3"
+  ],
+  "evx1": [
+    "cb416",
+    "even-skipped homeobox 1"
+  ],
+  "fabp7a": [
+    "B-FABP",
+    "blbp",
+    "brain lipid-binding protein",
+    "fabp7",
+    "fatty acid binding protein 7, brain, a",
+    "wu:fb62f07",
+    "wu:fq20b08"
+  ],
+  "fat2": [
+    "FAT atypical cadherin 2",
+    "fk09f07",
+    "wu:fk09f07"
+  ],
+  "fat4": [
+    "FAT atypical cadherin 4"
+  ],
+  "fezf2": [
+    "fez",
+    "FEZ family zinc finger 2",
+    "fezl",
+    "foreheadin",
+    "tof",
+    "too few",
+    "zgc:92690"
+  ],
+  "foxa2": [
+    "ax",
+    "axial",
+    "axl",
+    "etID309811.17",
+    "fkd1",
+    "forkhead box A2",
+    "HNF-3B",
+    "hnf3b",
+    "ik:tdsubc_2g8",
+    "mol",
+    "monorail",
+    "tdsubc_2g8",
+    "wu:fe05g04",
+    "xx:tdsubc_2g8"
+  ],
+  "foxb1a": [
+    "cb114",
+    "fkd3",
+    "forkhead box B1a",
+    "forkhead-3",
+    "foxb1.2",
+    "mar",
+    "mariposa"
+  ],
+  "ftr82": [
+    "cb579",
+    "finTRIM family, member 82",
+    "id:ibd1340",
+    "sb:cb579",
+    "si:dkey-252h13.6",
+    "wu:fb99c05",
+    "zgc:153276"
+  ],
+  "gad1a": [
+    "glutamate decarboxylase 1a",
+    "si:dkey-249g23.3"
+  ],
+  "gad1b": [
+    "gad1",
+    "GAD67",
+    "gad67",
+    "glutamate decarboxylase 1b"
+  ],
+  "gad2": [
+    "GAD65",
+    "gad65",
+    "glutamate decarboxylase 2",
+    "zgc:112198"
+  ],
+  "galn": [
+    "gal",
+    "galanin and GMAP prepropeptide"
+  ],
+  "gata2a": [
+    "GATA binding protein 2a",
+    "gata2",
+    "gta2",
+    "zg2"
+  ],
+  "gbx2": [
+    "fd07f12",
+    "gastrulation brain homeobox 2",
+    "gbx-2",
+    "wu:fd07f12"
+  ],
+  "gch1": [
+    "gch1a",
+    "GTP cyclohydrolase 1",
+    "wu:fc16b10",
+    "zgc:195269"
+  ],
+  "gfap-hcr": [
+    "af506734",
+    "cb345",
+    "etID36982.3",
+    "gfap",
+    "glial fibrillary acidic protein",
+    "wu:fb34h11",
+    "wu:fk42c12",
+    "xx:af506734",
+    "zgc:110485",
+    "zrf-1 antigen"
+  ],
+  "gfra1a": [
+    "gdnf family receptor alpha 1a",
+    "zgc:110129",
+    "zmp:0000001075"
+  ],
+  "ghrh": [
+    "growth hormone releasing hormone"
+  ],
+  "gjd2b": [
+    "cx35",
+    "cx35.1",
+    "cx35b",
+    "gap junction protein delta 2b",
+    "gja9"
+  ],
+  "gli1-hcr": [
+    "detour",
+    "dtr",
+    "GLI family zinc finger 1",
+    "gli1"
+  ],
+  "glyt1": [
+    "sho",
+    "shocked",
+    "slc6a9",
+    "solute carrier family 6 member 9"
+  ],
+  "glyt2": [
+    "si:dkey-7n10.12",
+    "slc6a5",
+    "solute carrier family 6 member 5"
+  ],
+  "gnat1": [
+    "fk56e06",
+    "G protein subunit alpha transducin 1",
+    "Galpha t1",
+    "transducin alpha (rod)",
+    "wu:fk56e06"
+  ],
+  "gng8": [
+    "G protein subunit gamma 8",
+    "zgc:110316"
+  ],
+  "grm2b": [
+    "gb:kf234084",
+    "glutamate metabotropic receptor 2b",
+    "grm2",
+    "mglur2b"
+  ],
+  "gyg1b": [
+    "glycogenin 1b",
+    "gygl",
+    "zgc:86679"
+  ],
+  "hcn1": [
+    "hc5",
+    "hyperpolarization activated cyclic nucleotide gated potassium channel 1",
+    "si:ch73-230k7.1",
+    "zmp:0000000818"
+  ],
+  "her2-hcr": [
+    "hairy-related 2",
+    "her2",
+    "Hes5a"
+  ],
+  "her4.1": [
+    "ch73-21g5.2",
+    "hairy-related 4, tandem duplicate 1",
+    "her4",
+    "Hes5e",
+    "wu:fe18g04",
+    "wu:fq41c06",
+    "zgc:55218"
+  ],
+  "hpdb": [
+    "4-hydroxyphenylpyruvate dioxygenase b",
+    "hpd",
+    "zgc:92456"
+  ],
+  "id2b": [
+    "hm:zeh0152",
+    "id2l",
+    "inhibitor of DNA binding 2b",
+    "zgc:73382"
+  ],
+  "inhbaa": [
+    "actba",
+    "activin beta A",
+    "activin beta A1",
+    "fk40h12",
+    "inhba",
+    "inhibin subunit beta Aa",
+    "wu:fk40h12"
+  ],
+  "insm2": [
+    "INSM transcriptional repressor 2"
+  ],
+  "irx1b": [
+    "iro1",
+    "iroquois homeobox 1b",
+    "ziro1"
+  ],
+  "isl1": [
+    "ISL LIM homeobox 1a",
+    "Isl-1",
+    "isl1a",
+    "islet-1"
+  ],
+  "isl2b": [
+    "ISL LIM homeobox 2b",
+    "isl3",
+    "zfIsl-3",
+    "zgc:109840"
+  ],
+  "kif11-hcr": [
+    "cb1",
+    "chunp6874",
+    "fa09c03",
+    "fb23c07",
+    "kif11",
+    "kinesin family member 11",
+    "kinesin-like protein 1",
+    "knsl1",
+    "sb:cb1",
+    "wu:fa09c03",
+    "wu:fb23c07"
+  ],
+  "kiss1": [
+    "KiSS-1 metastasis suppressor",
+    "kisspeptin"
+  ],
+  "lhx1a": [
+    "LIM homeobox 1a",
+    "lim1",
+    "lim1a",
+    "wu:fe25d04",
+    "wu:fj36b06"
+  ],
+  "lhx5": [
+    "LIM homeobox 5",
+    "lim5"
+  ],
+  "lhx9": [
+    "LIM homeobox 9",
+    "si:dkey-121a9.2",
+    "zgc:112196"
+  ],
+  "mafaa": [
+    "MAF bZIP transcription factor Aa",
+    "mafa",
+    "mafl",
+    "SMaf1"
+  ],
+  "mafba": [
+    "kr",
+    "kreisler",
+    "krml",
+    "MAF bZIP transcription factor Ba",
+    "MafB",
+    "mafb",
+    "val",
+    "valentino",
+    "wu:fc22d11",
+    "wu:fj82a09"
+  ],
+  "mafbb": [
+    "krml2",
+    "krml2.2",
+    "SMaf2",
+    "v-maf avian musculoaponeurotic fibrosarcoma oncogene homolog Bb",
+    "Zkrml2"
+  ],
+  "man2a2": [
+    "mannosidase, alpha, class 2A, member 2"
+  ],
+  "mc1r": [
+    "melanocortin 1 receptor"
+  ],
+  "mc3r": [
+    "melanocortin 3 receptor",
+    "zgc:194235"
+  ],
+  "mc4r": [
+    "melanocortin 4 receptor",
+    "si:dkey-151m6.62",
+    "zMC4"
+  ],
+  "mc5ra": [
+    "melanocortin 5a receptor",
+    "zMC5a"
+  ],
+  "mc5rb": [
+    "melanocortin 5b receptor",
+    "zgc:194217",
+    "zMC5b"
+  ],
+  "mcm2": [
+    "cb737",
+    "chunp6905",
+    "MCM2 minichromosome maintenance deficient 2",
+    "minichromosome maintenance complex component 2"
+  ],
+  "mef2cb": [
+    "myocyte enhancer factor 2cb",
+    "si:ch211-202e12.2"
+  ],
+  "mfge8a": [
+    "im:6895406",
+    "mfge8l",
+    "milk fat globule EGF and factor V/VIII domain containing a",
+    "zgc:110846"
+  ],
+  "mki67": [
+    "cb31",
+    "marker of proliferation Ki-67",
+    "sb:cb31",
+    "si:ch211-250b22.7",
+    "wu:fa11g09",
+    "wu:fb57a07",
+    "wu:fi14e05"
+  ],
+  "nefma": [
+    "neurofilament medium chain a",
+    "zgc:112359"
+  ],
+  "neurod1": [
+    "Beta2/NeuroD",
+    "etID309883.9",
+    "NDF1",
+    "neuro-D",
+    "neurod",
+    "neuronal differentiation 1",
+    "nrd"
+  ],
+  "neurod2": [
+    "fj49a11",
+    "NDF2",
+    "ndr2",
+    "neuronal differentiation 2",
+    "wu:fj49a11",
+    "zNdr2"
+  ],
+  "neurod6a": [
+    "atoh2a",
+    "ndr1a",
+    "neuronal differentiation 6a",
+    "Zath2a",
+    "zNdr1a"
+  ],
+  "neurod6b": [
+    "atoh2b",
+    "ndr1b",
+    "neuronal differentiation 6b",
+    "Zath2b",
+    "zgc:92543",
+    "zNdr1b"
+  ],
+  "neurog1": [
+    "cb260",
+    "chunp6899",
+    "neurod3",
+    "neurogenic differentiation 3",
+    "neurogenin",
+    "neurogenin 1",
+    "neurogenin1",
+    "ngn1",
+    "ngr1",
+    "Zath4c",
+    "zNgn1"
+  ],
+  "nfia": [
+    "nuclear factor I/A",
+    "si:ch211-88d2.2",
+    "wu:fq27e07",
+    "zgc:158351"
+  ],
+  "nfil3-6": [
+    "e4bp4-6",
+    "nuclear factor, interleukin 3 regulated, member 6",
+    "zgc:103704",
+    "zgc:77060"
+  ],
+  "nfixb": [
+    "nuclear factor I/Xb",
+    "zgc:136878"
+  ],
+  "ngb": [
+    "neuroglobin"
+  ],
+  "nhlh2": [
+    "nescient helix loop helix 2",
+    "NSCL1",
+    "zgc:77245"
+  ],
+  "nkx2.2a-hcr": [
+    "id:ibd5090",
+    "NK2 homeobox 2a",
+    "nk2.2",
+    "nkx2-2",
+    "nkx2.2",
+    "nkx2.2a",
+    "wu:fc83b01",
+    "zgc:136536"
+  ],
+  "nkx6.1": [
+    "NK6 homeobox 1",
+    "nkx6-1",
+    "zgc:92879"
+  ],
+  "nkx6.2": [
+    "NK6 homeobox 2",
+    "nkx6-2"
+  ],
+  "nocta": [
+    "ccrn4la",
+    "im:7147903",
+    "nocturnin a"
+  ],
+  "npas4a": [
+    "neuronal PAS domain protein 4a",
+    "npas4",
+    "wu:fj52d04",
+    "zgc:136764"
+  ],
+  "npb": [
+    "neuropeptide B",
+    "sb:cb313"
+  ],
+  "npbwr2a-hcr": [
+    "neuropeptides B/W receptor 2a",
+    "npbwr2a",
+    "si:dkey-202m22.7"
+  ],
+  "npm1a": [
+    "npm1",
+    "nucleophosmin 1a",
+    "sb:cb487"
+  ],
+  "npy4r-hcr": [
+    "neuropeptide Y receptor Y4",
+    "npy4r",
+    "npyrya",
+    "sb:eu249",
+    "zgc:195074",
+    "zgc:195090",
+    "zya"
+  ],
+  "nr2f1b": [
+    "COUPTFalpha-B",
+    "nr2f1l",
+    "nuclear receptor subfamily 2, group F, member 1b",
+    "zgc:65854",
+    "zgc:77353"
+  ],
+  "nr3c1": [
+    "fb13f09",
+    "glucocorticoid receptor",
+    "gr",
+    "nuclear receptor subfamily 3, group C, member 1 (glucocorticoid receptor)",
+    "utouto",
+    "utut",
+    "wu:fb13f09",
+    "zgc:113038"
+  ],
+  "nr3c2": [
+    "mineralocorticoid receptor",
+    "MR",
+    "mr",
+    "nuclear receptor subfamily 3, group C, member 2",
+    "si:ch211-189l17.1"
+  ],
+  "nr4a2a": [
+    "nuclear receptor subfamily 4, group A, member 2a",
+    "nurr1"
+  ],
+  "nr5a1a": [
+    "ff1b",
+    "nr5a4",
+    "nuclear receptor subfamily 5, group A, member 1a",
+    "SF1-A"
+  ],
+  "nrgna": [
+    "neurogranin (protein kinase C substrate, RC3) a",
+    "nrgn",
+    "wu:fk30d11"
+  ],
+  "nrp1b-hcr": [
+    "neuropilin 1b",
+    "nrp1b"
+  ],
+  "nsun2": [
+    "NOP2/Sun RNA methyltransferase 2",
+    "wu:fc65a08",
+    "zgc:55517"
+  ],
+  "ntn1b": [
+    "etID309922.3",
+    "net1",
+    "netrin 1b",
+    "ntn1"
+  ],
+  "nxph1": [
+    "neurexophilin 1",
+    "zgc:101108"
+  ],
+  "nxph2b-hcr": [
+    "neurexophilin 2b",
+    "nxph2b"
+  ],
+  "olig2-hcr": [
+    "olig2",
+    "oligodendrocyte lineage transcription factor 2",
+    "wu:fc64g09"
+  ],
+  "olig4": [
+    "olig3",
+    "Oligo4",
+    "oligodendrocyte transcription factor 4",
+    "wu:fc45e02",
+    "zgc:110483"
+  ],
+  "opn4b": [
+    "opn4l2",
+    "opn4m3",
+    "opsin 4b"
+  ],
+  "opn4xa": [
+    "opn4x-1",
+    "opn4x1",
+    "opsin 4xa"
+  ],
+  "opn7b": [
+    "novopsin-4",
+    "Opn5L1d",
+    "opsin 7, group member b",
+    "zmp:0000000847"
+  ],
+  "otx2b": [
+    "etID309955.17",
+    "id:ibd2915",
+    "orthodenticle homeobox 2b",
+    "otx2",
+    "zgc:136535",
+    "zotx-2",
+    "zOtx2"
+  ],
+  "oxtra": [
+    "itnpr-like 2",
+    "OTR(1)",
+    "oxtlr2",
+    "oxtr",
+    "oxytocin receptor a"
+  ],
+  "oxtrb": [
+    "itnpr-like 1",
+    "OTR(2)",
+    "oxtlr1",
+    "oxtrl",
+    "oxytocin receptor b"
+  ],
+  "pax3a": [
+    "etID309899.2",
+    "paired box 3a",
+    "pax3",
+    "zgc:92547"
+  ],
+  "pax6a": [
+    "cb280",
+    "etID309716.25",
+    "fc20e07",
+    "paired box 6a",
+    "pax-a",
+    "pax6",
+    "Pax6.1",
+    "pax[zf-a]",
+    "paxzfa",
+    "wu:fc20e07",
+    "zfpax-6a",
+    "zfpax-6b"
+  ],
+  "pax7a": [
+    "paired box 7a",
+    "pax7",
+    "pax7c",
+    "pax7d",
+    "pax7e"
+  ],
+  "pax7b": [
+    "paired box 7b"
+  ],
+  "pcbp3-hcr": [
+    "pcbp3",
+    "poly(rC) binding protein 3",
+    "zgc:109966"
+  ],
+  "pcna": [
+    "cb16",
+    "etID36690.10",
+    "fa28e03",
+    "fb36g03",
+    "proliferating cell nuclear antigen",
+    "wu:fa28e03",
+    "wu:fb36g03"
+  ],
+  "pcp4l1": [
+    "Purkinje cell protein 4 like 1",
+    "si:rp71-1g18.14"
+  ],
+  "phex": [
+    "phosphate regulating endopeptidase homolog, X-linked",
+    "wu:fx03e08"
+  ],
+  "pitx2": [
+    "paired-like homeodomain 2",
+    "pitx2a",
+    "pitx2b",
+    "pitx2c",
+    "zgc:110508",
+    "zpitx2c"
+  ],
+  "pmch1": [
+    "fj37c10",
+    "pmchl",
+    "pro-melanin-concentrating hormone, like",
+    "wu:fj37c10"
+  ],
+  "pmch2": [
+    "pmch",
+    "pro-melanin-concentrating hormone",
+    "si:ch211-260p3.3"
+  ],
+  "pnoca": [
+    "prepronociceptin a"
+  ],
+  "pnocb": [
+    "pnoc",
+    "prepronociceptin b",
+    "zgc:136385"
+  ],
+  "pomca": [
+    "ACTH",
+    "beta-endorphin",
+    "MSH",
+    "pomc",
+    "proopiomelanocortin a",
+    "si:bz36d5.2"
+  ],
+  "pou4f2": [
+    "brn-3b",
+    "brn3.2",
+    "brn3b",
+    "POU class 4 homeobox 2"
+  ],
+  "prkcda": [
+    "fb09d10",
+    "fv43b11",
+    "prkcd",
+    "protein kinase C, delta a",
+    "wu:fb09d10",
+    "wu:fv43b11",
+    "zgc:56558"
+  ],
+  "prlhr2a": [
+    "prolactin releasing hormone receptor 2a",
+    "PrRPR2a",
+    "v2r1"
+  ],
+  "ptch1-hcr": [
+    "lep",
+    "leprechaun",
+    "patched 1",
+    "ptc2",
+    "ptch1"
+  ],
+  "ptf1a": [
+    "pancreas associated transcription factor 1a",
+    "Ptfa",
+    "si:zc142h2.2",
+    "zgc:112216"
+  ],
+  "pth2r": [
+    "parathyroid hormone 2 receptor a",
+    "pth2ra",
+    "pthr2",
+    "zgc:123155",
+    "zPTH2R"
+  ],
+  "pvalb6": [
+    "parvalbumin 6",
+    "zgc:103753"
+  ],
+  "pyya": [
+    "peptide YYa",
+    "pyy",
+    "zgc:194161",
+    "zgc:194175"
+  ],
+  "pyyb": [
+    "peptide YYb",
+    "si:ch211-250b22.5"
+  ],
+  "r3hdm2": [
+    "R3H domain containing 2"
+  ],
+  "rasd2": [
+    "RASD family member 2a",
+    "rasd2a",
+    "rhes",
+    "zgc:114118"
+  ],
+  "rbpms2b": [
+    "Hermes",
+    "rbpms2",
+    "RNA binding protein, mRNA processing factor 2b",
+    "zgc:55559",
+    "zgc:77170"
+  ],
+  "rgs4-hcr": [
+    "cb436",
+    "regulator of G protein signaling 4",
+    "rgs4",
+    "sb:cb436",
+    "wu:fc06d08"
+  ],
+  "rpl5a": [
+    "mg:cb01f08",
+    "ribosomal protein L5a",
+    "rpl5l",
+    "zgc:77176"
+  ],
+  "rpp25b": [
+    "ribonuclease P/MRP subunit p25, b"
+  ],
+  "rprm3-hcr": [
+    "reprimo, TP53 dependent G2 arrest mediator homolog 3",
+    "rprm3",
+    "zgc:92658"
+  ],
+  "rspo1-hcr": [
+    "cb1071",
+    "fj81e05",
+    "R-spondin 1",
+    "rspo1",
+    "wu:fj81e05",
+    "zgc:92153"
+  ],
+  "rx1": [
+    "etID309857.22",
+    "retinal homeobox gene 1"
+  ],
+  "s100b-hcr": [
+    "S100 calcium binding protein, beta (neural)",
+    "s100b",
+    "si:dkey-110p14.2",
+    "wu:fq18b10",
+    "zgc:92776"
+  ],
+  "satb1a": [
+    "SATB homeobox 1a",
+    "sb:cb955",
+    "si:ch211-195k18.2"
+  ],
+  "satb1b": [
+    "fk82h07",
+    "SATB homeobox 1b",
+    "wu:fk82h07"
+  ],
+  "satb2": [
+    "SATB homeobox 2",
+    "si:ch211-223c6.1"
+  ],
+  "scrt1b": [
+    "scratch family zinc finger 1b",
+    "zgc:113646"
+  ],
+  "sema3aa": [
+    "sem1a",
+    "sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3Aa",
+    "sema3A1",
+    "sema3a1",
+    "semaZ1a"
+  ],
+  "sema3fa": [
+    "sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3Fa",
+    "sema3f1",
+    "wu:fb92d12"
+  ],
+  "sema3fb": [
+    "sb:cb931",
+    "sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3Fb",
+    "sema3f2"
+  ],
+  "shhb-hcr": [
+    "shhb",
+    "sonic hedgehog signaling molecule b",
+    "tiggy winkle hedgehog",
+    "twh",
+    "twhh"
+  ],
+  "si_dkey-237h12.3": [
+    "sb:eu654",
+    "si:dkey-237h12.3"
+  ],
+  "six3b": [
+    "cb347",
+    "SIX homeobox 3b",
+    "six3.2",
+    "six6"
+  ],
+  "slc17a6a": [
+    "slc17a6l",
+    "solute carrier family 17 member 6a",
+    "VGLUT2.2",
+    "vglut2b",
+    "wu:fj12c01"
+  ],
+  "slc17a6b": [
+    "blu",
+    "blumenkohl",
+    "si:packt73.2",
+    "si:packt90.2",
+    "si:xx-packt73.2",
+    "slc17a6",
+    "solute carrier family 17 member 6b",
+    "VGLUT2.1",
+    "vglut2a"
+  ],
+  "slc17a7a": [
+    "slc17a7",
+    "solute carrier family 17 member 7a",
+    "vglut1"
+  ],
+  "slc17a7b": [
+    "si:ch1073-327k18.1",
+    "solute carrier family 17 member 7b"
+  ],
+  "slc6a3": [
+    "DAT",
+    "dat",
+    "dopamine transporter",
+    "solute carrier family 6 member 3"
+  ],
+  "sox10": [
+    "cls",
+    "colorless",
+    "colourless",
+    "golas",
+    "gos",
+    "sox10b",
+    "SRY-box transcription factor 10",
+    "zgc:100757"
+  ],
+  "sox14": [
+    "SRY-box transcription factor 14",
+    "zgc:123197"
+  ],
+  "sox19a": [
+    "cb799",
+    "fc66c01",
+    "sox19",
+    "SRY-box transcription factor 19a",
+    "wu:fc66c01",
+    "Zf-Sox 19"
+  ],
+  "sox1b": [
+    "SRY-box transcription factor 1b"
+  ],
+  "sox2": [
+    "cb236",
+    "soxp",
+    "SRY-box transcription factor 2",
+    "wu:fb83g04",
+    "wu:fc14d07",
+    "zgc:65860",
+    "zgc:77389"
+  ],
+  "sox7": [
+    "SRY-box transcription factor 7"
+  ],
+  "sp5l-hcr": [
+    "cb577",
+    "fc23b01",
+    "sb:cb577",
+    "Sp5 transcription factor-like",
+    "sp5l",
+    "spr2",
+    "wu:fc23b01"
+  ],
+  "sp9": [
+    "sp9 transcription factor",
+    "zgc:85876"
+  ],
+  "sst1.1": [
+    "fd57e04",
+    "PPSS1",
+    "somatostatin 1, tandem duplicate 1",
+    "SS1",
+    "sst1",
+    "wu:fd57e04",
+    "zgc:92779"
+  ],
+  "sst2": [
+    "PPSS2",
+    "smst",
+    "somatostatin 2",
+    "SS4",
+    "SSII",
+    "sst"
+  ],
+  "sst5": [
+    "somatostatin 5",
+    "SS5"
+  ],
+  "sst6": [
+    "somatostatin 6.2",
+    "SS6",
+    "sst6.2",
+    "zgc:195219",
+    "zgc:195243"
+  ],
+  "sstr1a": [
+    "somatostatin receptor 1a",
+    "sstr1"
+  ],
+  "stc2a-hcr": [
+    "fd13c01",
+    "im:6908722",
+    "stanniocalcin 2a",
+    "stc2",
+    "stc2a",
+    "wu:fd13c01",
+    "zgc:136650"
+  ],
+  "tac1": [
+    "gamma pptac1(preprotachykinin 1)",
+    "si:dkey-202e17.4",
+    "tachykinin precursor 1"
+  ],
+  "tac3b": [
+    "tac2b",
+    "tachykinin precursor 3b"
+  ],
+  "tbr1b": [
+    "T-box brain transcription factor 1b",
+    "tbr1",
+    "zf-tbr1"
+  ],
+  "tbx20": [
+    "cb826",
+    "hrt",
+    "hrT",
+    "T-box transcription factor 20",
+    "whz",
+    "ZF-TBX20"
+  ],
+  "tbx2b": [
+    "fby",
+    "hm:zeh1581",
+    "lor",
+    "T-box transcription factor 2b",
+    "tbx-c",
+    "tbx2",
+    "tbxc",
+    "zeh1581"
+  ],
+  "tcima": [
+    "fa99h09",
+    "tc1a",
+    "transcriptional and immune response regulator a",
+    "wu:fa99h09",
+    "zgc:110340"
+  ],
+  "tfap2a": [
+    "ap2",
+    "ap2a",
+    "cb93",
+    "fb83f04",
+    "fc31a07",
+    "lockjaw",
+    "low",
+    "mob",
+    "mont blanc",
+    "transcription factor AP-2 alpha",
+    "wu:fb83f04",
+    "wu:fc31a07"
+  ],
+  "tfap2b": [
+    "ap2b",
+    "si:dkey-5e16.1",
+    "transcription factor AP-2 beta",
+    "zgc:110163"
+  ],
+  "tfap2d": [
+    "si:dkey-5e16.2",
+    "transcription factor AP-2 delta (activating enhancer binding protein 2 delta)",
+    "zgc:114196"
+  ],
+  "tfap2e": [
+    "transcription factor AP-2 epsilon",
+    "zgc:65882",
+    "zgc:77338"
+  ],
+  "th": [
+    "th1",
+    "tyrosine hydroxylase"
+  ],
+  "th2": [
+    "tyrosine hydroxylase 2"
+  ],
+  "top2a": [
+    "DNA topoisomerase II alpha",
+    "fc08c07",
+    "wu:fc08c07"
+  ],
+  "trh-hcr": [
+    "thyrotropin-releasing hormone",
+    "trh",
+    "zgc:110168"
+  ],
+  "tsnare1": [
+    "si:ch211-208k15.1",
+    "T-SNARE Domain Containing 1"
+  ],
+  "tubb5": [
+    "tubulin, beta 5"
+  ],
+  "uncx": [
+    "UNC homeobox"
+  ],
+  "uts1": [
+    "si:ch211-243j20.4",
+    "ucn",
+    "ucn1",
+    "UCN1",
+    "UI",
+    "urocortin 1",
+    "wu:fq17a01"
+  ],
+  "vsx1": [
+    "etID309864.17",
+    "visual system homeobox 1 homolog, chx10-like"
+  ],
+  "zbtb18": [
+    "si:ch211-221n23.1",
+    "zinc finger and BTB domain containing 18",
+    "znf238"
+  ],
+  "zic1": [
+    "odd-paired-like",
+    "opl",
+    "wu:fj51c06",
+    "zgc:136736",
+    "zic family member 1 (odd-paired homolog, Drosophila)"
+  ],
+  "zic2a": [
+    "cb851",
+    "fb26a03",
+    "wu:fb26a03",
+    "zic family member 2 (odd-paired homolog, Drosophila), a",
+    "zic2",
+    "zic2.1"
+  ],
+  "zic4": [
+    "fj36d02",
+    "wu:fj36d02",
+    "zgc:154123",
+    "zic family member 4"
+  ],
+  "znf536": [
+    "si:ch211-116i17.2",
+    "si:ch211-139o14.1",
+    "si:ch211-225j17.1",
+    "si:zc225j17.1",
+    "zinc finger protein 536"
+  ]
+}

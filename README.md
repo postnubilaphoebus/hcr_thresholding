@@ -1,4 +1,4 @@
-# HCR marker thresholding
+# HCR average marker thresholding
 
 Install with Python 3.10 or later:
 
@@ -6,21 +6,23 @@ Install with Python 3.10 or later:
 python -m pip install -r requirements.txt
 ```
 
-Process the PTU-treated aligned images, supplying the HCR root, `2_aligned_images`, or `PTU_treated`, and a whole-brain TIFF mask in aligned space:
+Supply the HCR root or `3_processed_images_uploaded` folder, and a whole-brain TIFF mask registered in the same space:
 
 ```bash
-python process_markers.py --hcr-path /path/to/HCR --mask-path /path/to/HCR_skinning_mask_no_eyes.tif --output-dir results --limit 3
+python process_markers.py --hcr-path /path/to/HCR --mask-path /path/to/whole_brain_mask.tif --output-dir average_results --limit 3
 ```
 
-Omit `--limit` to process all specimen folders. The scan selects aligned single-marker NRRDs by specimen and marker names, including the observed channel and c-fos naming exceptions; ambiguous or TIFF-only folders are reported and skipped. Negative intensities inside the brain are clipped to zero. Large volumes require several GB of RAM. Add `--no-depth-correction` to disable the default linear slice correction; this correction can boost ventral regions too much in some images. It divides TIFF-order slices by factors from 1 to 2; it is not the GCaMP-based, wavelength-specific correction for raw CZI images.
+The script selects one average from each marker's `transformations_average/skin_removed` folder. Marker names come from top-level folder names, including any `-hcr` suffix; dated `Uploaded ...` folders are excluded. Omit `--limit` to process all markers. Negative intensities inside the brain are clipped to zero. Large volumes require several GB of RAM.
+
+Depth correction is off by default. Add `--depth-correction` to enable the linear slice correction; it can boost ventral regions too much in some images. It divides TIFF-order slices by factors from 1 to 2; it is not the GCaMP-based, wavelength-specific correction for raw CZI images.
 
 ```bash
-python reconstruct_marker.py --input-dir results --output-dir reconstructed agrn alh1a2
-python reconstruct_marker.py --input-dir results --output-dir reconstructed --mask /path/to/habenula.tif agrn
+python reconstruct_marker.py --input-dir average_results --output-dir reconstructed cort agrn
+python reconstruct_marker.py --input-dir average_results --output-dir reconstructed --mask /path/to/habenula.tif cort
 ```
 
-Names must match exactly; every matching specimen is reconstructed. The optional region mask must already be registered in the same space and have the same ZYX shape and orientation as the brain mask and aligned images. Nonzero mask pixels are kept. Reconstruction is a float32 TIFF with intensities from 0 to 100; TIFFs do not retain spatial registration metadata.
+Exact marker names take priority. Unambiguous synonyms resolve with a warning; ambiguous names and unknown names require an exact choice. The bundled offline aliases use the ZFIN [Previous Names](https://zfin.org/downloads/aliases.txt) and [Genetic Markers](https://zfin.org/downloads/genetic_markers.txt) reports downloaded on 22 December 2026. `marker_synonym_sources.tsv` records matched, unmatched, and ambiguous identifiers; unmatched markers remain searchable by their folder names. The optional region mask must already be registered in the same space and have the same ZYX shape and orientation as the supplied brain mask and average images. Nonzero mask pixels are kept. Reconstruction is a float32 TIFF with intensities from 0 to 100; TIFFs do not retain spatial registration metadata. Shape matching alone cannot establish registration or whether a mask covers the intended brain regions.
 
-Each specimen/marker has two files: a losslessly verified `.crackle` binary volume and a `.npy` float32 vector. For each positive voxel, in increasing C-order flattened ZYX index (`(z * Y + y) * X + x`), the vector holds its depth-corrected intensity as a percentage of the maximum within the whole-brain mask. Other voxels reconstruct as zero. Existing output pairs are not overwritten.
+Each marker has two files: a losslessly verified `.crackle` binary volume and a `.npy` float32 vector. For each positive voxel, in increasing C-order flattened ZYX index (`(z * Y + y) * X + x`), the vector holds its depth-corrected intensity as a percentage of the maximum within the supplied brain mask. Other voxels reconstruct as zero. Existing output pairs are not overwritten. Use a new output directory for averages; outputs from the older specimen-based script use a different layout.
 
-Thresholding adapts [`tune_final.py`](https://github.com/postnubilaphoebus/hcr_thresholding) (local source commit `1ac2e7cbedbb875a5b9a9e84630b68af84a12e11`): masked Otsu, followed when needed by the correlation-dimension sweep. The dimension calculation samples voxels for memory efficiency; constant images yield no positives and a failed dimension sweep falls back to Otsu.
+Thresholding adapts [`tune_final.py`](https://github.com/postnubilaphoebus/hcr_thresholding) (local source commit `1ac2e7cbedbb875a5b9a9e84630b68af84a12e11`): masked Otsu, followed when needed by the correlation-dimension sweep. The dimension calculation samples voxels for memory efficiency; constant images yield no positives and a failed dimension sweep falls back to Otsu. As in the original rule, a broad Otsu foreground with at most 1,000 voxels above 100/255 yields an empty mask.

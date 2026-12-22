@@ -6,7 +6,7 @@ import crackle
 import numpy as np
 
 
-def save_marker(output_dir, paper, marker, positive_mask, normalized_image):
+def save_marker(output_dir, marker, positive_mask, normalized_image):
     mask = np.asarray(positive_mask)
     image = np.asarray(normalized_image)
     if mask.ndim != 3 or image.shape != mask.shape:
@@ -15,9 +15,8 @@ def save_marker(output_dir, paper, marker, positive_mask, normalized_image):
         raise ValueError("The positive mask must contain only 0 and 1")
     if not np.all(np.isfinite(image)) or np.any(image < 0) or np.any(image > 1):
         raise ValueError("The normalized intensity image must contain finite values from 0 to 1")
-    for name in (paper, marker):
-        if not name or name in (".", "..") or Path(name).name != name or "\\" in name:
-            raise ValueError(f"Invalid paper or marker name: {name!r}")
+    if not marker or marker in (".", "..") or Path(marker).name != marker or "\\" in marker:
+        raise ValueError(f"Invalid marker name: {marker!r}")
 
     mask = np.ascontiguousarray(mask, dtype=np.uint8)
     compressed = crackle.compress(mask, allow_pins=False, markov_model_order=0)
@@ -26,7 +25,7 @@ def save_marker(output_dir, paper, marker, positive_mask, normalized_image):
         raise ValueError("Crackle failed to reproduce the positive mask exactly")
     intensities = np.asarray(image.ravel(order="C")[mask.ravel(order="C").astype(bool)] * 100, dtype=np.float32)
 
-    directory = Path(output_dir) / paper
+    directory = Path(output_dir)
     directory.mkdir(parents=True, exist_ok=True)
     mask_path = directory / f"{marker}.crackle"
     intensity_path = directory / f"{marker}.npy"
